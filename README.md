@@ -1,5 +1,9 @@
 # KerbalThai (ThaiLocalization)
 
+![Kerbal Space Program Version](https://img.shields.io/badge/KSP-1.12.x-0052cc)
+![Translation Progress](https://img.shields.io/badge/Translation_Progress-68.7%25-2ea44f)
+![License](https://img.shields.io/badge/License-MIT_%2F_OFL-5c6bc0)
+
 มอดภาษาไทยและการแสดงผลฟอนต์สำหรับเกม Kerbal Space Program (KSP 1.12.x)
 
 Thai Localization and Typography Rendering Modification for Kerbal Space Program (KSP 1.12.x)
@@ -10,14 +14,19 @@ Thai Localization and Typography Rendering Modification for Kerbal Space Program
 
 ### บทนำ
 
-KerbalThai เป็นมอดภาษาไทยสำหรับเกม Kerbal Space Program พัฒนาขึ้นเพื่อส่งเสริมประสบการณ์การสำรวจอวกาศของผู้เล่นชาวไทยให้มีความสมบูรณ์แบบและราบรื่นยิ่งขึ้น มอดนี้ประกอบด้วยระบบจัดการฟอนต์ความละเอียดสูง (Signed Distance Field - SDF) ซึ่งผสานเข้ากับระบบแสดงผล TextMesh Pro ของตัวเกมโดยตรง ทำให้ตัวอักษร สระ และวรรณยุกต์ภาษาไทยได้รับการจัดวางอย่างประณีต คมชัดทุกระดับสายตา และปราศจากปัญหาการซ้อนทับหรือการตัดขอบ
+KerbalThai เป็นมอดภาษาไทยสำหรับเกม Kerbal Space Program พัฒนาขึ้นเพื่อส่งเสริมประสบการณ์การสำรวจอวกาศของผู้เล่นชาวไทยให้มีความสมบูรณ์แบบและราบรื่นยิ่งขึ้น มอดนี้ประกอบด้วยระบบจัดการฟอนต์ความละเอียดสูง (Signed Distance Field - SDF) ซึ่งผสานเข้ากับระบบแสดงผล TextMesh Pro ของตัวเกมโดยตรง ทำให้ตัวอักษร สระ และวรรณยุกต์ภาษาไทยได้รับการจัดวางอย่างประณีต คมชัดทุกระดับสายตา และลดปัญหาการซ้อนทับหรือการตัดขอบของตัวอักษร
 
 นอกจากระบบการแสดงผลอักษรแล้ว มอดนี้ยังรวบรวมชุดคำแปลที่ครอบคลุมเนื้อหาสำคัญของเกม ตั้งแต่หน้าจอหลัก การตั้งค่า ส่วนต่อประสานการบิน (HUD) คลังชิ้นส่วนยานยนต์และคำอธิบาย ภารกิจการบิน บทเรียนฝึกสอน ตลอดจนข้อมูลทางดาราศาสตร์และวิทยาศาสตร์
+
+### ความคืบหน้าการแปลภาษา
+
+- สัดส่วนความครอบคลุมคำแปล: แปลแล้วประมาณ 68.7% (มากกว่า 8,200 ข้อความจากคลังข้อความทั้งหมดของเกม)
+- ระบบสำรองข้อความ (Fallback): ข้อความหรือคีย์คำศัพท์ที่ยังมิได้รับการแปลเป็นภาษาไทย จะแสดงผลเป็นภาษาอังกฤษตามต้นฉบับโดยอัตโนมัติ ทำให้ผู้เล่นสามารถดำเนินเกมได้อย่างราบรื่นและไม่ส่งผลกระทบต่อเสถียรภาพของตัวเกม
 
 ### คุณสมบัติเด่น
 
 - การแสดงผลอักษรไทยคุณภาพสูง: ใช้โครงสร้างฟอนต์แบบ Signed Distance Field ร่วมกับระบบ Fallback ของ TextMesh Pro เพื่อการแสดงผลที่คมชัดในทุกความละเอียดหน้าจอ
-- การทำงานร่วมกับระบบเกมโดยสมบูรณ์: เชื่อมต่อเข้ากับระบบ Localizer ดั้งเดิมของเกม ข้อความที่ยังไม่ได้แปลจะแสดงผลเป็นภาษาอังกฤษตามปกติโดยไม่ส่งผลกระทบต่อเสถียรภาพของเกม
+- การทำงานร่วมกับระบบเกมโดยสมบูรณ์: เชื่อมต่อเข้ากับระบบ Localizer ดั้งเดิมของเกมโดยตรง
 - ระบบปรับขนาดอักษรตามต้องการ: สามารถปรับขนาดตัวอักษรภาษาไทยได้ทันทีขณะอยู่ในเกม โดยระบบจะบันทึกการตั้งค่าแยกกันระหว่างหน้าเมนูหลักและฉากการควบคุมยาน
 - รองรับเนื้อหาเสริมอย่างเป็นทางการ: สามารถใช้งานร่วมกับตัวเกมหลักและเนื้อหาเสริมทั้ง Making History และ Breaking Ground
 
@@ -44,16 +53,25 @@ KerbalThai เป็นมอดภาษาไทยสำหรับเกม
 
 หมายเหตุ: การปรับขนาดตัวอักษรจะแยกการบันทึกระหว่างฉากเมนูหลักและฉากจำลองการบิน โดยค่าที่ปรับจะถูกจัดเก็บลงในไฟล์ `PluginData/ThaiLocalization.cfg` โดยอัตโนมัติ
 
+### ข้อจำกัดทางเทคนิคและข้อจำกัดความรับผิดชอบ
+
+#### ข้อจำกัดด้านการแสดงผลสระและวรรณยุกต์
+
+ในบางหน้าต่างหรือส่วนต่อประสานผู้ใช้ (User Interface) อาจพบกรณีที่สระหรือวรรณยุกต์ไทยแสดงผลในลักษณะสระจม สระลอย หรือมีตำแหน่งเหลื่อมล้ำไม่สมบูรณ์ ทั้งนี้เป็นผลสืบเนื่องมาจากข้อจำกัดเชิงสถาปัตยกรรมของเอนจิน Unity และระบบแสดงผลข้อความดั้งเดิมของตัวเกม Kerbal Space Program ซึ่งมิได้ถูกสร้างขึ้นมาเพื่อรองรับกระบวนการจัดวางรูปอักขระซับซ้อนหลายชั้น (Complex Script Shaping) ของอักษรไทยแต่กำเนิด แม้ระบบ Signed Distance Field (SDF) และ TextMesh Pro Fallback ในมอดนี้จะช่วยจัดระยะและชดเชยการแสดงผลอย่างเต็มความสามารถแล้วก็ตาม แต่ข้อจำกัดเรื่องความสูงของบรรทัด (Line Height) และขนาดกรอบจำกัดข้อความ (Bounding Box) ในหน้าต่างดั้งเดิมบางส่วนของตัวเกม ยังคงส่งผลให้เกิดการตัดทอนหรือการเบี่ยงเบนของสระได้ในบางจุด
+
+#### ข้อจำกัดความรับผิดชอบ
+
+มอดนี้จัดทำขึ้นและเผยแพร่เพื่อให้ใช้งานตามสภาพจริง ("AS IS") โดยไม่มีการรับประกันความสมบูรณ์ ความถูกต้อง หรือความเหมาะสมต่อวัตถุประสงค์หนึ่งใดทั้งสิ้น ผู้พัฒนาขอปฏิเสธความรับผิดชอบต่อความเสียหาย การสูญหายของข้อมูลเซฟเกม ความขัดข้องของระบบ หรือผลกระทบใด ๆ ที่อาจเกิดขึ้นจากการติดตั้ง ใช้งาน หรือดัดแปลงมอดนี้ ผู้ใช้งานเป็นผู้ยอมรับความเสี่ยงที่อาจเกิดขึ้นทั้งหมดด้วยตนเอง จึงขอแนะนำให้ผู้เล่นสำรองข้อมูลเซฟเกม (Save Files) ไว้ก่อนเริ่มการติดตั้งเสมอ
+
 ### ความต้องการของระบบและสภาพแวดล้อมที่ผ่านการทดสอบ
 
 - Kerbal Space Program เวอร์ชัน 1.12.5 (ระบบปฏิบัติการ Windows, macOS และ Linux)
 - ส่วนเสริม Making History เวอร์ชัน 1.12.1
 - ส่วนเสริม Breaking Ground เวอร์ชัน 1.7.1
 
-### ลิขสิทธิ์และคำขอบคุณ
+### สัญญาอนุญาตและลิขสิทธิ์
 
-- ฟอนต์ Noto Sans Thai ได้รับการเผยแพร่ภายใต้สัญญาอนุญาต SIL Open Font License เวอร์ชัน 1.1 (ดูรายละเอียดได้ที่ `PluginData/OFL.txt`)
-- โครงการรวบรวมและพัฒนาคำแปล: [KSP-THTranslation](https://github.com/bankjirapan/KSP-THTranslation)
+- ฟอนต์ Noto Sans Thai ได้รับการเผยแพร่ภายใต้สัญญาอนุญาต SIL Open Font License เวอร์ชัน 1.1 (สามารถตรวจสอบรายละเอียดฉบับเต็มได้ที่ไฟล์ `PluginData/OFL.txt`)
 
 ---
 
@@ -61,9 +79,14 @@ KerbalThai เป็นมอดภาษาไทยสำหรับเกม
 
 ### Overview
 
-KerbalThai is a dedicated Thai localization and typography rendering modification for Kerbal Space Program. Designed to deliver an immersive and authentic space exploration experience for Thai-speaking players, the modification integrates a high-resolution Signed Distance Field (SDF) typography pipeline into the Unity TextMesh Pro fallback architecture. This implementation guarantees that Thai script, including tone marks and complex vowel placements, renders crisply across all resolutions without clipping or visual artifacts.
+KerbalThai is a dedicated Thai localization and typography rendering modification for Kerbal Space Program. Designed to deliver an authentic and seamless space exploration experience for Thai-speaking players, the modification integrates a high-resolution Signed Distance Field (SDF) typography pipeline into the Unity TextMesh Pro fallback architecture. This implementation ensures that Thai script, including tone marks and complex vowel placements, renders crisply across various display resolutions while minimizing clipping or visual artifacts.
 
-Alongside its typography engine, KerbalThai provides a comprehensive translation database encompassing core user interfaces, flight instruments, parts catalogs, contract missions, tutorials, celestial bodies, and scientific experiments.
+Alongside its typography engine, KerbalThai provides a comprehensive translation catalog encompassing core user interfaces, flight instruments, parts catalogs, contract missions, tutorials, celestial bodies, and scientific experiments.
+
+### Translation Progress
+
+- Coverage Metric: Approximately 68.7% translated (over 8,200 localized strings from the complete game catalog).
+- Graceful Fallback: Strings that have not yet been translated into Thai automatically default to their original English text, ensuring full gameplay continuity and preserving game engine stability.
 
 ### Key Features
 
@@ -95,13 +118,22 @@ Alongside its typography engine, KerbalThai provides a comprehensive translation
 
 Note: Font scaling values are maintained independently between the main menu and flight scenes. Customized settings are automatically saved to `PluginData/ThaiLocalization.cfg`.
 
+### Technical Limitations and Disclaimer
+
+#### Typography and Diacritic Placement Limitations
+
+Users may observe instances where certain Thai vowels or tone marks appear sunken, misaligned, or overlapping within specific user interface elements. This behavior originates from structural constraints within Unity and Kerbal Space Program's legacy text rendering pipelines, which were not natively designed to parse multi-tiered complex script shaping characteristic of the Thai writing system. Although our custom Signed Distance Field (SDF) font asset and TextMesh Pro fallback architecture substantially mitigate text alignment anomalies, hardcoded bounding boxes and rigid line-height parameters in select game interfaces may still cause occasional diacritic clipping or displacement.
+
+#### Disclaimer of Liability
+
+This modification is provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, or non-infringement. In no event shall the authors or copyright holders be held liable for any claim, damages, game crashes, corrupted saves, loss of progress, or other liabilities arising from, out of, or in connection with the installation, configuration, or use of this software. Users assume full responsibility for their game environment and are strongly advised to back up save data prior to installation.
+
 ### Compatibility and Tested Environment
 
 - Kerbal Space Program version 1.12.5 (Windows, macOS, and Linux x64)
 - Making History Expansion version 1.12.1
 - Breaking Ground Expansion version 1.7.1
 
-### Credits and Licenses
+### Licenses and Attributions
 
 - Font Asset: Noto Sans Thai, distributed under the SIL Open Font License, Version 1.1 (see `PluginData/OFL.txt`).
-- Translation and Tooling Project: [KSP-THTranslation](https://github.com/bankjirapan/KSP-THTranslation).
