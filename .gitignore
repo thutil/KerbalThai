@@ -1,0 +1,4 @@
+.DS_Store
+*.cfg.bak
+PluginData/ThaiLocalization.cfg
+PluginData/ThaiSDF_preview.png
