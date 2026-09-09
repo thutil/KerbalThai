@@ -23,13 +23,6 @@ KerbalThai เป็นมอดภาษาไทยสำหรับเกม
 - สัดส่วนความครอบคลุมคำแปล: แปลแล้วประมาณ 68.7% (มากกว่า 8,200 ข้อความจากคลังข้อความทั้งหมดของเกม)
 - ระบบสำรองข้อความ (Fallback): ข้อความหรือคีย์คำศัพท์ที่ยังมิได้รับการแปลเป็นภาษาไทย จะแสดงผลเป็นภาษาอังกฤษตามต้นฉบับโดยอัตโนมัติ ทำให้ผู้เล่นสามารถดำเนินเกมได้อย่างราบรื่นและไม่ส่งผลกระทบต่อเสถียรภาพของตัวเกม
 
-### คุณสมบัติเด่น
-
-- การแสดงผลอักษรไทยคุณภาพสูง: ใช้โครงสร้างฟอนต์แบบ Signed Distance Field ร่วมกับระบบ Fallback ของ TextMesh Pro เพื่อการแสดงผลที่คมชัดในทุกความละเอียดหน้าจอ
-- การทำงานร่วมกับระบบเกมโดยสมบูรณ์: เชื่อมต่อเข้ากับระบบ Localizer ดั้งเดิมของเกมโดยตรง
-- ระบบปรับขนาดอักษรตามต้องการ: สามารถปรับขนาดตัวอักษรภาษาไทยได้ทันทีขณะอยู่ในเกม โดยระบบจะบันทึกการตั้งค่าแยกกันระหว่างหน้าเมนูหลักและฉากการควบคุมยาน
-- รองรับเนื้อหาเสริมอย่างเป็นทางการ: สามารถใช้งานร่วมกับตัวเกมหลักและเนื้อหาเสริมทั้ง Making History และ Breaking Ground
-
 ### วิธีการติดตั้ง
 
 1. คัดลอกโฟลเดอร์ `ThaiLocalization` ไปวางไว้ในโฟลเดอร์ `GameData` ของเกม Kerbal Space Program  
@@ -87,13 +80,6 @@ Alongside its typography engine, KerbalThai provides a comprehensive translation
 
 - Coverage Metric: Approximately 68.7% translated (over 8,200 localized strings from the complete game catalog).
 - Graceful Fallback: Strings that have not yet been translated into Thai automatically default to their original English text, ensuring full gameplay continuity and preserving game engine stability.
-
-### Key Features
-
-- High-Fidelity Thai Typography: Powered by a dedicated Signed Distance Field font asset attached to the TextMesh Pro fallback system, preserving crisp glyph outlines and accurate diacritic alignment.
-- Native Integration: Directly hooks into KSP's built-in localization pipeline. Untranslated text cleanly defaults to English without compromising performance or stability.
-- Dynamic In-Game Font Scaling: Allows immediate adjustment of Thai text scaling during gameplay, with independent profiles preserved for the main menu and flight scenes.
-- Expansion Support: Fully compatible with the base game as well as the Making History and Breaking Ground expansions.
 
 ### Installation Instructions
 
