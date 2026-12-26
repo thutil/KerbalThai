@@ -1,7 +1,7 @@
 # KerbalThai (ThaiLocalization)
 
 ![Kerbal Space Program Version](https://img.shields.io/badge/KSP-1.12.x-0052cc)
-![Translation Progress](https://img.shields.io/badge/Translation_Progress-68.7%25-2ea44f)
+![Translation Progress](https://img.shields.io/badge/Translation_Progress-Complete-2ea44f)
 ![License](https://img.shields.io/badge/License-MIT_%2F_OFL-5c6bc0)
 
 มอดภาษาไทยและการแสดงผลฟอนต์สำหรับเกม Kerbal Space Program (KSP 1.12.x)
@@ -20,7 +20,8 @@ KerbalThai เป็นมอดภาษาไทยสำหรับเกม
 
 ### ความคืบหน้าการแปลภาษา
 
-- สัดส่วนความครอบคลุมคำแปล: แปลแล้วประมาณ 68.7% (มากกว่า 8,200 ข้อความจากคลังข้อความทั้งหมดของเกม)
+- สัดส่วนความครอบคลุมคำแปล: แปลครบทุกข้อความที่ควรแปลแล้ว รวมส่วนเสริม Breaking Ground (11,556 จาก 12,750 ข้อความของเกม)
+- ข้อความที่ตั้งใจคงไว้เป็นภาษาอังกฤษ: ศัพท์เทคนิค (เช่น Δv, SAS, RCS, Apoapsis/Periapsis) ชื่อเฉพาะ รหัสภายในเกม และคำค้นหาชิ้นส่วน (Part Search Tags) เพื่อให้ความหมายไม่คลาดเคลื่อนและช่องค้นหาชิ้นส่วนทำงานได้ตามปกติ
 - ระบบสำรองข้อความ (Fallback): ข้อความหรือคีย์คำศัพท์ที่ยังมิได้รับการแปลเป็นภาษาไทย จะแสดงผลเป็นภาษาอังกฤษตามต้นฉบับโดยอัตโนมัติ ทำให้ผู้เล่นสามารถดำเนินเกมได้อย่างราบรื่นและไม่ส่งผลกระทบต่อเสถียรภาพของตัวเกม
 
 ### วิธีการติดตั้ง
@@ -78,7 +79,8 @@ Alongside its typography engine, KerbalThai provides a comprehensive translation
 
 ### Translation Progress
 
-- Coverage Metric: Approximately 68.7% translated (over 8,200 localized strings from the complete game catalog).
+- Coverage Metric: Every string meant to be translated is now in Thai, including the Breaking Ground expansion (11,556 of 12,750 game strings).
+- Intentionally Kept in English: Technical terms (such as Δv, SAS, RCS, Apoapsis/Periapsis), proper names, internal identifiers, and part search tags, so that meanings stay precise and the in-game part search keeps working.
 - Graceful Fallback: Strings that have not yet been translated into Thai automatically default to their original English text, ensuring full gameplay continuity and preserving game engine stability.
 
 ### Installation Instructions
