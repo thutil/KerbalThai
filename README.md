@@ -100,6 +100,7 @@ KerbalThai เป็นมอดภาษาไทยสำหรับเกม
 | :--- | :--- |
 | `Alt` + `=` | ปรับเพิ่มขนาดตัวอักษรภาษาไทยขึ้น 5% |
 | `Alt` + `-` | ปรับลดขนาดตัวอักษรภาษาไทยลง 5% |
+| `Alt` + `O` (กดค้าง) | แสดงข้อความภาษาอังกฤษต้นฉบับของข้อความบนหน้าจอ เมื่อปล่อยปุ่มจะกลับเป็นภาษาไทย |
 | `Alt` + `D` | บันทึกข้อมูลการวินิจฉัยฟอนต์และสถานะคำแปลลงในไฟล์ `KSP.log` |
 
 หมายเหตุ: การปรับขนาดตัวอักษรจะแยกการบันทึกระหว่างฉากเมนูหลักและฉากจำลองการบิน โดยค่าที่ปรับจะถูกจัดเก็บลงในไฟล์ `PluginData/ThaiLocalization.cfg` โดยอัตโนมัติ
@@ -209,6 +210,7 @@ Close the game, delete `GameData/ThaiLocalization`, and change `buildID64.txt` b
 | :--- | :--- |
 | `Alt` + `=` | Increase Thai font scale by 5% |
 | `Alt` + `-` | Decrease Thai font scale by 5% |
+| `Alt` + `O` (hold) | Show the original English for the text on screen; releasing the keys switches back to Thai |
 | `Alt` + `D` | Output localization and typography diagnostic metrics to `KSP.log` |
 
 Note: Font scaling values are maintained independently between the main menu and flight scenes. Customized settings are automatically saved to `PluginData/ThaiLocalization.cfg`.
