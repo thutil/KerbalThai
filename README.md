@@ -21,7 +21,7 @@ Thai Localization and Typography Rendering Modification for Kerbal Space Program
 
 ### บทนำ
 
-KerbalThai เป็นมอดภาษาไทยสำหรับเกม Kerbal Space Program พัฒนาขึ้นเพื่อส่งเสริมประสบการณ์การสำรวจอวกาศของผู้เล่นชาวไทยให้มีความสมบูรณ์แบบและราบรื่นยิ่งขึ้น มอดนี้ประกอบด้วยระบบจัดการฟอนต์ความละเอียดสูง (Signed Distance Field - SDF) ซึ่งผสานเข้ากับระบบแสดงผล TextMesh Pro ของตัวเกมโดยตรง ทำให้ตัวอักษร สระ และวรรณยุกต์ภาษาไทยได้รับการจัดวางอย่างประณีต คมชัดทุกระดับสายตา และลดปัญหาการซ้อนทับหรือการตัดขอบของตัวอักษร ข้อความยาวส่วนใหญ่ เช่น รายละเอียดสัญญา จะขึ้นบรรทัดใหม่ตรงขอบคำไทย ไม่ตัดกลางคำ (คำอธิบายชิ้นส่วนยังตัดแบบเดิม)
+KerbalThai เป็นมอดภาษาไทยสำหรับเกม Kerbal Space Program พัฒนาขึ้นเพื่อส่งเสริมประสบการณ์การสำรวจอวกาศของผู้เล่นชาวไทยให้มีความสมบูรณ์แบบและราบรื่นยิ่งขึ้น มอดนี้ประกอบด้วยระบบจัดการฟอนต์ความละเอียดสูง (Signed Distance Field - SDF) ซึ่งผสานเข้ากับระบบแสดงผล TextMesh Pro ของตัวเกมโดยตรง ทำให้ตัวอักษร สระ และวรรณยุกต์ภาษาไทยได้รับการจัดวางอย่างประณีต คมชัดทุกระดับสายตา และลดปัญหาการซ้อนทับหรือการตัดขอบของตัวอักษร ข้อความยาวจะขึ้นบรรทัดใหม่ตรงขอบคำไทย ไม่ตัดกลางคำ (ยกเว้นหน้าต่างของ MechJeb และ KIS/KAS)
 
 นอกจากระบบการแสดงผลอักษรแล้ว มอดนี้ยังรวบรวมชุดคำแปลที่ครอบคลุมเนื้อหาสำคัญของเกม ตั้งแต่หน้าจอหลัก การตั้งค่า ส่วนต่อประสานการบิน (HUD) คลังชิ้นส่วนยานยนต์และคำอธิบาย ภารกิจการบิน บทเรียนฝึกสอน ตลอดจนข้อมูลทางดาราศาสตร์และวิทยาศาสตร์
 
@@ -132,7 +132,7 @@ KerbalThai เป็นมอดภาษาไทยสำหรับเกม
 
 ### Overview
 
-KerbalThai is a dedicated Thai localization and typography rendering modification for Kerbal Space Program. Designed to deliver an authentic and seamless space exploration experience for Thai-speaking players, the modification integrates a high-resolution Signed Distance Field (SDF) typography pipeline into the Unity TextMesh Pro fallback architecture. This implementation ensures that Thai script, including tone marks and complex vowel placements, renders crisply across various display resolutions while minimizing clipping or visual artifacts. Most long Thai text, such as contract details, wraps between words instead of in the middle of one; part descriptions do not yet.
+KerbalThai is a dedicated Thai localization and typography rendering modification for Kerbal Space Program. Designed to deliver an authentic and seamless space exploration experience for Thai-speaking players, the modification integrates a high-resolution Signed Distance Field (SDF) typography pipeline into the Unity TextMesh Pro fallback architecture. This implementation ensures that Thai script, including tone marks and complex vowel placements, renders crisply across various display resolutions while minimizing clipping or visual artifacts. Long Thai text wraps between words instead of in the middle of one, except in MechJeb and KIS/KAS windows.
 
 Alongside its typography engine, KerbalThai provides a comprehensive translation catalog encompassing core user interfaces, flight instruments, parts catalogs, contract missions, tutorials, celestial bodies, and scientific experiments.
 
