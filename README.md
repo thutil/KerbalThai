@@ -8,6 +8,12 @@
 
 Thai Localization and Typography Rendering Modification for Kerbal Space Program (KSP 1.12.x)
 
+![ศูนย์อวกาศพร้อมคำอธิบายอาคารภาษาไทย / Space Center with a Thai building tooltip](PluginData/screenshots/space-center.jpg)
+
+| โรงประกอบยานและข้อมูลชิ้นส่วน / Editor and part info | หน้าจอการบิน / Flight HUD |
+| :---: | :---: |
+| ![โรงประกอบยานพร้อมข้อมูลชิ้นส่วนภาษาไทย / Editor with Thai part info](PluginData/screenshots/editor.jpg) | ![หน้าจอการบินภาษาไทย / Flight HUD in Thai](PluginData/screenshots/flight.jpg) |
+
 ---
 
 ## ภาษาไทย (Thai)
