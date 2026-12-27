@@ -8,9 +8,9 @@
 
 Thai Localization and Typography Rendering Modification for Kerbal Space Program (KSP 1.12.x)
 
-![ศูนย์อวกาศพร้อมคำอธิบายอาคารภาษาไทย / Space Center with a Thai building tooltip](PluginData/screenshots/space-center.jpg)
+![โรงประกอบยานพร้อมธงชาติไทยและข้อมูลชิ้นส่วนภาษาไทย / Editor with the Thai flag and Thai part info](PluginData/screenshots/editor.jpg)
 
-| ![หน้าโหลดเกม / Loading screen](PluginData/screenshots/loading.jpg)<br>หน้าโหลดเกม<br>Loading screen | ![โรงประกอบยานและข้อมูลชิ้นส่วน / Editor and part info](PluginData/screenshots/editor.jpg)<br>โรงประกอบยานและข้อมูลชิ้นส่วน<br>Editor and part info | ![หน้าจอการบิน / Flight HUD](PluginData/screenshots/flight.jpg)<br>หน้าจอการบิน<br>Flight HUD |
+| ![หน้าโหลดเกม / Loading screen](PluginData/screenshots/loading.jpg)<br>หน้าโหลดเกม<br>Loading screen | ![ศูนย์อวกาศ / Space Center](PluginData/screenshots/space-center.jpg)<br>ศูนย์อวกาศ<br>Space Center | ![หน้าจอการบิน / Flight HUD](PluginData/screenshots/flight.jpg)<br>หน้าจอการบิน<br>Flight HUD |
 | :---: | :---: | :---: |
 | ![สัญญาทดสอบชิ้นส่วน / Part testing contract](PluginData/screenshots/contract-part-test.jpg)<br>สัญญาทดสอบชิ้นส่วน<br>Part testing contract | ![สัญญาสำรวจ Mun / Mun exploration contract](PluginData/screenshots/contract-explore-mun.jpg)<br>สัญญาสำรวจ Mun<br>Mun exploration contract | ![รายการสัญญาทั้งหมด / Contract list](PluginData/screenshots/contract-list.jpg)<br>รายการสัญญาทั้งหมด<br>Contract list |
 | ![สัญญาจัดวางดาวเทียม / Satellite contract](PluginData/screenshots/contract-satellite.jpg)<br>สัญญาจัดวางดาวเทียม<br>Satellite contract | ![สัญญาจาก mod SCANsat / SCANsat mod contract](PluginData/screenshots/contract-scansat.jpg)<br>สัญญาจาก mod SCANsat<br>SCANsat mod contract | ![อาคารบริหาร / Administration Building](PluginData/screenshots/administration.jpg)<br>อาคารบริหาร<br>Administration Building |
@@ -37,7 +37,7 @@ KerbalThai เป็นมอดภาษาไทยสำหรับเกม
 #### สิ่งที่ต้องมี
 
 - Kerbal Space Program 1.12.x
-- [ModuleManager](https://ksp.sarbian.com/jenkins/job/ModuleManager/) (ไม่บังคับ) ใช้เฉพาะการแปลชื่อและคำอธิบายชิ้นส่วนจากมอดอื่น หากมีไฟล์ `ModuleManager.x.x.x.dll` อยู่ใน `GameData` แล้ว ไม่ต้องติดตั้งซ้ำ
+- [ModuleManager](https://github.com/sarbian/ModuleManager/releases/latest) (ไม่บังคับ) ใช้เฉพาะการแปลชื่อและคำอธิบายชิ้นส่วนจากมอดอื่น ให้แตกไฟล์ ZIP แล้ววางไฟล์ `ModuleManager.x.x.x.dll` ไว้ใน `GameData` โดยตรง หากมีไฟล์นี้อยู่แล้ว ไม่ต้องติดตั้งซ้ำ
 
 #### ขั้นตอนการติดตั้ง
 
@@ -146,7 +146,7 @@ Alongside its typography engine, KerbalThai provides a comprehensive translation
 #### Requirements
 
 - Kerbal Space Program 1.12.x
-- [ModuleManager](https://ksp.sarbian.com/jenkins/job/ModuleManager/) (optional). Only needed for the translated names and descriptions of parts from other mods. If `GameData` already contains a `ModuleManager.x.x.x.dll`, you do not need to install it again.
+- [ModuleManager](https://github.com/sarbian/ModuleManager/releases/latest) (optional). Only needed for the translated names and descriptions of parts from other mods. Extract its ZIP and put `ModuleManager.x.x.x.dll` directly in `GameData`. If that file is already there, you do not need to install it again.
 
 #### Steps
 
