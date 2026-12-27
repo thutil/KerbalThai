@@ -21,7 +21,7 @@ Thai Localization and Typography Rendering Modification for Kerbal Space Program
 
 ### บทนำ
 
-KerbalThai เป็นมอดภาษาไทยสำหรับเกม Kerbal Space Program พัฒนาขึ้นเพื่อส่งเสริมประสบการณ์การสำรวจอวกาศของผู้เล่นชาวไทยให้มีความสมบูรณ์แบบและราบรื่นยิ่งขึ้น มอดนี้ประกอบด้วยระบบจัดการฟอนต์ความละเอียดสูง (Signed Distance Field - SDF) ซึ่งผสานเข้ากับระบบแสดงผล TextMesh Pro ของตัวเกมโดยตรง ทำให้ตัวอักษร สระ และวรรณยุกต์ภาษาไทยได้รับการจัดวางอย่างประณีต คมชัดทุกระดับสายตา และลดปัญหาการซ้อนทับหรือการตัดขอบของตัวอักษร
+KerbalThai เป็นมอดภาษาไทยสำหรับเกม Kerbal Space Program พัฒนาขึ้นเพื่อส่งเสริมประสบการณ์การสำรวจอวกาศของผู้เล่นชาวไทยให้มีความสมบูรณ์แบบและราบรื่นยิ่งขึ้น มอดนี้ประกอบด้วยระบบจัดการฟอนต์ความละเอียดสูง (Signed Distance Field - SDF) ซึ่งผสานเข้ากับระบบแสดงผล TextMesh Pro ของตัวเกมโดยตรง ทำให้ตัวอักษร สระ และวรรณยุกต์ภาษาไทยได้รับการจัดวางอย่างประณีต คมชัดทุกระดับสายตา และลดปัญหาการซ้อนทับหรือการตัดขอบของตัวอักษร ข้อความยาวส่วนใหญ่ เช่น รายละเอียดสัญญา จะขึ้นบรรทัดใหม่ตรงขอบคำไทย ไม่ตัดกลางคำ (คำอธิบายชิ้นส่วนยังตัดแบบเดิม)
 
 นอกจากระบบการแสดงผลอักษรแล้ว มอดนี้ยังรวบรวมชุดคำแปลที่ครอบคลุมเนื้อหาสำคัญของเกม ตั้งแต่หน้าจอหลัก การตั้งค่า ส่วนต่อประสานการบิน (HUD) คลังชิ้นส่วนยานยนต์และคำอธิบาย ภารกิจการบิน บทเรียนฝึกสอน ตลอดจนข้อมูลทางดาราศาสตร์และวิทยาศาสตร์
 
@@ -30,6 +30,7 @@ KerbalThai เป็นมอดภาษาไทยสำหรับเกม
 - สัดส่วนความครอบคลุมคำแปล: แปลครบทุกข้อความที่ควรแปลแล้ว รวมส่วนเสริม Breaking Ground (11,568 จาก 12,750 ข้อความของเกม)
 - mod อื่น ๆ: แปลเมนู ปุ่ม และข้อความอีกราว 2,900 รายการ (เช่น MechJeb, SCANsat, KIS/KAS, Station Parts Expansion Redux) และชื่อกับคำอธิบายของชิ้นส่วนจาก mod อีก 203 ชิ้น ส่วนชื่อชิ้นส่วนต้องติดตั้ง ModuleManager ด้วย
 - ข้อความที่ตั้งใจคงไว้เป็นภาษาอังกฤษ: ศัพท์เทคนิค (เช่น Δv, SAS, RCS, Apoapsis/Periapsis) ชื่อเฉพาะ รหัสภายในเกม และคำค้นหาชิ้นส่วน (Part Search Tags) เพื่อให้ความหมายไม่คลาดเคลื่อนและช่องค้นหาชิ้นส่วนทำงานได้ตามปกติ
+- ชื่อบริษัทในสัญญา: ตั้งใหม่เป็นชื่อล้อเลียนแบบไทย เช่น "เจ๊บรับซื้อของเก่าและอะไหล่ยาน" (Jeb's Junkyard) ชื่อเดิมดูได้ในคำบรรยายของแต่ละบริษัท
 - ระบบสำรองข้อความ (Fallback): ข้อความหรือคีย์คำศัพท์ที่ยังมิได้รับการแปลเป็นภาษาไทย จะแสดงผลเป็นภาษาอังกฤษตามต้นฉบับโดยอัตโนมัติ ทำให้ผู้เล่นสามารถดำเนินเกมได้อย่างราบรื่นและไม่ส่งผลกระทบต่อเสถียรภาพของตัวเกม
 
 ### วิธีการติดตั้ง
@@ -131,7 +132,7 @@ KerbalThai เป็นมอดภาษาไทยสำหรับเกม
 
 ### Overview
 
-KerbalThai is a dedicated Thai localization and typography rendering modification for Kerbal Space Program. Designed to deliver an authentic and seamless space exploration experience for Thai-speaking players, the modification integrates a high-resolution Signed Distance Field (SDF) typography pipeline into the Unity TextMesh Pro fallback architecture. This implementation ensures that Thai script, including tone marks and complex vowel placements, renders crisply across various display resolutions while minimizing clipping or visual artifacts.
+KerbalThai is a dedicated Thai localization and typography rendering modification for Kerbal Space Program. Designed to deliver an authentic and seamless space exploration experience for Thai-speaking players, the modification integrates a high-resolution Signed Distance Field (SDF) typography pipeline into the Unity TextMesh Pro fallback architecture. This implementation ensures that Thai script, including tone marks and complex vowel placements, renders crisply across various display resolutions while minimizing clipping or visual artifacts. Most long Thai text, such as contract details, wraps between words instead of in the middle of one; part descriptions do not yet.
 
 Alongside its typography engine, KerbalThai provides a comprehensive translation catalog encompassing core user interfaces, flight instruments, parts catalogs, contract missions, tutorials, celestial bodies, and scientific experiments.
 
@@ -140,6 +141,7 @@ Alongside its typography engine, KerbalThai provides a comprehensive translation
 - Coverage Metric: Every string meant to be translated is now in Thai, including the Breaking Ground expansion (11,568 of 12,750 game strings).
 - Other Mods: About 2,900 menu, button and message strings from other mods (such as MechJeb, SCANsat, KIS/KAS and Station Parts Expansion Redux) are translated, plus the names and descriptions of 203 mod parts. The part names need ModuleManager.
 - Intentionally Kept in English: Technical terms (such as Δv, SAS, RCS, Apoapsis/Periapsis), proper names, internal identifiers, and part search tags, so that meanings stay precise and the in-game part search keeps working.
+- Contract Companies: Renamed as Thai-style parodies, for example "เจ๊บรับซื้อของเก่าและอะไหล่ยาน" for Jeb's Junkyard. Each company's description gives its original name.
 - Graceful Fallback: Strings that have not yet been translated into Thai automatically default to their original English text, ensuring full gameplay continuity and preserving game engine stability.
 
 ### Installation Instructions
