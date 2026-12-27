@@ -20,7 +20,8 @@ KerbalThai เป็นมอดภาษาไทยสำหรับเกม
 
 ### ความคืบหน้าการแปลภาษา
 
-- สัดส่วนความครอบคลุมคำแปล: แปลครบทุกข้อความที่ควรแปลแล้ว รวมส่วนเสริม Breaking Ground (11,556 จาก 12,750 ข้อความของเกม)
+- สัดส่วนความครอบคลุมคำแปล: แปลครบทุกข้อความที่ควรแปลแล้ว รวมส่วนเสริม Breaking Ground (11,568 จาก 12,750 ข้อความของเกม)
+- mod อื่น ๆ: แปลเมนู ปุ่ม และข้อความอีกราว 2,900 รายการ (เช่น MechJeb, SCANsat, KIS/KAS, Station Parts Expansion Redux) และชื่อกับคำอธิบายของชิ้นส่วนจาก mod อีก 203 ชิ้น ส่วนชื่อชิ้นส่วนต้องติดตั้ง ModuleManager ด้วย
 - ข้อความที่ตั้งใจคงไว้เป็นภาษาอังกฤษ: ศัพท์เทคนิค (เช่น Δv, SAS, RCS, Apoapsis/Periapsis) ชื่อเฉพาะ รหัสภายในเกม และคำค้นหาชิ้นส่วน (Part Search Tags) เพื่อให้ความหมายไม่คลาดเคลื่อนและช่องค้นหาชิ้นส่วนทำงานได้ตามปกติ
 - ระบบสำรองข้อความ (Fallback): ข้อความหรือคีย์คำศัพท์ที่ยังมิได้รับการแปลเป็นภาษาไทย จะแสดงผลเป็นภาษาอังกฤษตามต้นฉบับโดยอัตโนมัติ ทำให้ผู้เล่นสามารถดำเนินเกมได้อย่างราบรื่นและไม่ส่งผลกระทบต่อเสถียรภาพของตัวเกม
 
@@ -79,7 +80,8 @@ Alongside its typography engine, KerbalThai provides a comprehensive translation
 
 ### Translation Progress
 
-- Coverage Metric: Every string meant to be translated is now in Thai, including the Breaking Ground expansion (11,556 of 12,750 game strings).
+- Coverage Metric: Every string meant to be translated is now in Thai, including the Breaking Ground expansion (11,568 of 12,750 game strings).
+- Other Mods: About 2,900 menu, button and message strings from other mods (such as MechJeb, SCANsat, KIS/KAS and Station Parts Expansion Redux) are translated, plus the names and descriptions of 203 mod parts. The part names need ModuleManager.
 - Intentionally Kept in English: Technical terms (such as Δv, SAS, RCS, Apoapsis/Periapsis), proper names, internal identifiers, and part search tags, so that meanings stay precise and the in-game part search keeps working.
 - Graceful Fallback: Strings that have not yet been translated into Thai automatically default to their original English text, ensuring full gameplay continuity and preserving game engine stability.
 
