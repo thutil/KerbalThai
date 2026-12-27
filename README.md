@@ -10,9 +10,10 @@ Thai Localization and Typography Rendering Modification for Kerbal Space Program
 
 ![ศูนย์อวกาศพร้อมคำอธิบายอาคารภาษาไทย / Space Center with a Thai building tooltip](PluginData/screenshots/space-center.jpg)
 
-| โรงประกอบยานและข้อมูลชิ้นส่วน / Editor and part info | หน้าจอการบิน / Flight HUD |
-| :---: | :---: |
-| ![โรงประกอบยานพร้อมข้อมูลชิ้นส่วนภาษาไทย / Editor with Thai part info](PluginData/screenshots/editor.jpg) | ![หน้าจอการบินภาษาไทย / Flight HUD in Thai](PluginData/screenshots/flight.jpg) |
+| ![หน้าโหลดเกม / Loading screen](PluginData/screenshots/loading.jpg)<br>หน้าโหลดเกม<br>Loading screen | ![โรงประกอบยานและข้อมูลชิ้นส่วน / Editor and part info](PluginData/screenshots/editor.jpg)<br>โรงประกอบยานและข้อมูลชิ้นส่วน<br>Editor and part info | ![หน้าจอการบิน / Flight HUD](PluginData/screenshots/flight.jpg)<br>หน้าจอการบิน<br>Flight HUD |
+| :---: | :---: | :---: |
+| ![สัญญาทดสอบชิ้นส่วน / Part testing contract](PluginData/screenshots/contract-part-test.jpg)<br>สัญญาทดสอบชิ้นส่วน<br>Part testing contract | ![สัญญาสำรวจ Mun / Mun exploration contract](PluginData/screenshots/contract-explore-mun.jpg)<br>สัญญาสำรวจ Mun<br>Mun exploration contract | ![รายการสัญญาทั้งหมด / Contract list](PluginData/screenshots/contract-list.jpg)<br>รายการสัญญาทั้งหมด<br>Contract list |
+| ![สัญญาจัดวางดาวเทียม / Satellite contract](PluginData/screenshots/contract-satellite.jpg)<br>สัญญาจัดวางดาวเทียม<br>Satellite contract | ![สัญญาจาก mod SCANsat / SCANsat mod contract](PluginData/screenshots/contract-scansat.jpg)<br>สัญญาจาก mod SCANsat<br>SCANsat mod contract | ![อาคารบริหาร / Administration Building](PluginData/screenshots/administration.jpg)<br>อาคารบริหาร<br>Administration Building |
 
 ---
 
@@ -33,16 +34,65 @@ KerbalThai เป็นมอดภาษาไทยสำหรับเกม
 
 ### วิธีการติดตั้ง
 
-1. คัดลอกโฟลเดอร์ `ThaiLocalization` ไปวางไว้ในโฟลเดอร์ `GameData` ของเกม Kerbal Space Program  
-   (เส้นทางปลายทางจะมีลักษณะดังนี้: `Kerbal Space Program/GameData/ThaiLocalization/`)
-2. ไปยังโฟลเดอร์หลักของเกม Kerbal Space Program แล้วเปิดไฟล์ `buildID64.txt` ด้วยโปรแกรมแก้ไขข้อความ เช่น Notepad หรือ TextEdit
-3. ค้นหาบรรทัด `language = en-us` (หรือรหัสภาษาเดิมที่ตั้งไว้) แล้วแก้ไขเป็น `language = th`
-4. บันทึกไฟล์และเริ่มเปิดเกมตามปกติ
+#### สิ่งที่ต้องมี
 
-#### ข้อควรทราบที่สำคัญ
+- Kerbal Space Program 1.12.x
+- [ModuleManager](https://ksp.sarbian.com/jenkins/job/ModuleManager/) (ไม่บังคับ) ใช้เฉพาะการแปลชื่อและคำอธิบายชิ้นส่วนจากมอดอื่น หากมีไฟล์ `ModuleManager.x.x.x.dll` อยู่ใน `GameData` แล้ว ไม่ต้องติดตั้งซ้ำ
 
-- ตัวเกม Kerbal Space Program ตรวจสอบภาษาที่ใช้งานจากไฟล์ `buildID64.txt` ขณะเริ่มต้นระบบผ่านฟังก์ชัน `Localizer.GetLanguageIdFromFile()` เท่านั้น การเปลี่ยนค่าภาษาในไฟล์ `settings.cfg` จะไม่มีผลต่อการแสดงผลภาษาในเกม
-- หากมีการตรวจสอบความสมบูรณ์ของไฟล์เกม (Verify Integrity of Game Files) หรือเมื่อตัวเกมได้รับการอัปเดตผ่าน Steam ไฟล์ `buildID64.txt` อาจถูกเขียนทับกลับเป็นค่าเริ่มต้น ในกรณีดังกล่าว จำเป็นต้องเข้าไปแก้ไขค่านั้นใหม่อีกครั้ง
+#### ขั้นตอนการติดตั้ง
+
+1. **ปิดเกม** แล้วสำรองโฟลเดอร์ `saves` ไว้ก่อน
+2. **ดาวน์โหลดมอด** จาก [ไฟล์ ZIP เวอร์ชันล่าสุด](https://github.com/thutil/KerbalThai/archive/refs/heads/main.zip) (หรือกดปุ่ม **Code → Download ZIP** ที่ด้านบนของหน้านี้) แล้วแตกไฟล์
+3. **เปลี่ยนชื่อโฟลเดอร์** ที่แตกออกมาจาก `KerbalThai-main` เป็น `ThaiLocalization`
+4. **เปิดโฟลเดอร์ของเกม** หากใช้ Steam ให้คลิกขวาที่ Kerbal Space Program → **Manage → Browse local files**
+5. **ย้ายโฟลเดอร์ `ThaiLocalization`** ไปไว้ใน `GameData` ให้ได้โครงสร้างดังนี้
+
+   ```text
+   Kerbal Space Program/
+   ├── buildID64.txt
+   └── GameData/
+       ├── Squad/
+       └── ThaiLocalization/
+           ├── Localization/
+           ├── Patches/
+           ├── PluginData/
+           └── Plugins/
+   ```
+
+   หากเปิด `ThaiLocalization` แล้วพบโฟลเดอร์ `KerbalThai-main` ซ้อนอยู่ข้างใน ให้ย้ายไฟล์ข้างในออกมาหนึ่งชั้น
+
+6. **ตั้งภาษาของเกม** เปิดไฟล์ `buildID64.txt` ในโฟลเดอร์หลักของเกมด้วย Notepad หรือ TextEdit แก้บรรทัด `language` เป็นค่านี้ แล้วบันทึก
+
+   ```text
+   language = th
+   ```
+
+7. **เปิดเกม** หากติดตั้งสำเร็จ เมนูหลักจะแสดงคำว่า `Start Game (เริ่มเกม)`
+
+> ต้องแก้ภาษาที่ `buildID64.txt` เท่านั้น การแก้ `LANGUAGE` ใน `settings.cfg` ไม่มีผล
+
+#### การแก้ปัญหาที่พบบ่อย
+
+| อาการ | วิธีแก้ |
+| :--- | :--- |
+| เกมยังเป็นภาษาอังกฤษทั้งหมด | ตรวจว่า `buildID64.txt` เป็น `language = th` แล้วปิดและเปิดเกมใหม่ |
+| เคยเป็นภาษาไทย แต่กลับไปเป็นภาษาอังกฤษ | Steam อาจเขียนทับ `buildID64.txt` หลังอัปเดตเกมหรือใช้ Verify integrity ให้ทำขั้นตอนที่ 6 ซ้ำ |
+| ตัวอักษรไทยเป็นกรอบสี่เหลี่ยมหรือไม่แสดง | ตรวจว่ามี `Plugins/ThaiLocalization.dll`, `PluginData/ThaiSDF.png` และ `PluginData/ThaiSDF.json` ครบ |
+| ชื่อชิ้นส่วนจากมอดอื่นยังเป็นภาษาอังกฤษ | ติดตั้ง ModuleManager ทั้งนี้มอดที่ยังไม่มีคำแปลจะแสดงภาษาอังกฤษตามเดิม |
+| ตัวอักษรใหญ่หรือเล็กเกินไป | กด `Alt` + `=` หรือ `Alt` + `-` ในเกม |
+
+หากยังไม่หาย ให้ค้นหาคำว่า `[ThaiLocalization]` ในไฟล์ `KSP.log` แล้วแนบบรรทัดที่พบมาในหน้า [Issues](https://github.com/thutil/KerbalThai/issues)
+
+#### การอัปเดต
+
+1. ปิดเกม
+2. หากเคยปรับขนาดตัวอักษร ให้เก็บไฟล์ `ThaiLocalization/PluginData/ThaiLocalization.cfg` ไว้ก่อน
+3. ลบโฟลเดอร์ `GameData/ThaiLocalization` เดิม แล้วทำขั้นตอนที่ 2, 3 และ 5 ใหม่ อย่าเก็บโฟลเดอร์เก่าไว้ใน `GameData` แม้จะเปลี่ยนชื่อแล้ว เพราะเกมจะโหลดทั้งสองชุด
+4. นำ `ThaiLocalization.cfg` ที่เก็บไว้กลับไปวางใน `PluginData`
+
+#### การถอนการติดตั้ง
+
+ปิดเกม ลบโฟลเดอร์ `GameData/ThaiLocalization` แล้วแก้ `buildID64.txt` กลับเป็น `language = en-us` มอดนี้ไม่ได้เพิ่มชิ้นส่วนใหม่ ยานที่สร้างไว้จึงไม่ขึ้นกับมอดนี้
 
 ### ปุ่มลัดการใช้งานในเกม
 
@@ -93,16 +143,65 @@ Alongside its typography engine, KerbalThai provides a comprehensive translation
 
 ### Installation Instructions
 
-1. Copy the `ThaiLocalization` directory into the `GameData` folder of your Kerbal Space Program installation.  
-   (The resulting directory path should be `Kerbal Space Program/GameData/ThaiLocalization/`).
-2. Navigate to the root folder of Kerbal Space Program and open the `buildID64.txt` file using any text editor.
-3. Locate the line specifying `language = en-us` (or your current language code) and modify it to `language = th`.
-4. Save the file and launch the game.
+#### Requirements
 
-#### Important Notes
+- Kerbal Space Program 1.12.x
+- [ModuleManager](https://ksp.sarbian.com/jenkins/job/ModuleManager/) (optional). Only needed for the translated names and descriptions of parts from other mods. If `GameData` already contains a `ModuleManager.x.x.x.dll`, you do not need to install it again.
 
-- Kerbal Space Program reads its language identifier exclusively from `buildID64.txt` during the initial bootstrap sequence via `Localizer.GetLanguageIdFromFile()`. Editing the language field inside `settings.cfg` has no effect on runtime localization.
-- If you perform an integrity check on game files or when Steam automatically updates the game, `buildID64.txt` may be reset to default values. If this occurs, simply re-apply the language modification above.
+#### Steps
+
+1. **Close the game** and back up your `saves` folder.
+2. **Download the mod** as the [latest ZIP file](https://github.com/thutil/KerbalThai/archive/refs/heads/main.zip) (or use **Code → Download ZIP** at the top of this page) and extract it.
+3. **Rename the extracted folder** from `KerbalThai-main` to `ThaiLocalization`.
+4. **Open the game folder.** On Steam, right-click Kerbal Space Program → **Manage → Browse local files**.
+5. **Move the `ThaiLocalization` folder** into `GameData`, so that it looks like this:
+
+   ```text
+   Kerbal Space Program/
+   ├── buildID64.txt
+   └── GameData/
+       ├── Squad/
+       └── ThaiLocalization/
+           ├── Localization/
+           ├── Patches/
+           ├── PluginData/
+           └── Plugins/
+   ```
+
+   If `ThaiLocalization` contains another `KerbalThai-main` folder, move the inner files up one level.
+
+6. **Set the game language.** Open `buildID64.txt` in the main game folder with any text editor, change the `language` line to the following, and save:
+
+   ```text
+   language = th
+   ```
+
+7. **Launch the game.** If the installation worked, the main menu shows `Start Game (เริ่มเกม)`.
+
+> The language must be set in `buildID64.txt`. Changing `LANGUAGE` in `settings.cfg` has no effect.
+
+#### Troubleshooting
+
+| Symptom | Fix |
+| :--- | :--- |
+| The whole game is still in English | Check that `buildID64.txt` says `language = th`, then restart the game. |
+| The game was in Thai but went back to English | Steam may overwrite `buildID64.txt` after an update or an integrity check. Repeat step 6. |
+| Thai text shows as boxes or is missing | Check that `Plugins/ThaiLocalization.dll`, `PluginData/ThaiSDF.png` and `PluginData/ThaiSDF.json` are all present. |
+| Part names from other mods are still in English | Install ModuleManager. Mods without a Thai translation stay in English. |
+| The text is too large or too small | Press `Alt` + `=` or `Alt` + `-` in the game. |
+
+If the problem remains, search `KSP.log` for `[ThaiLocalization]` and include the lines you find in a new [issue](https://github.com/thutil/KerbalThai/issues).
+
+#### Updating
+
+1. Close the game.
+2. If you changed the font size, keep a copy of `ThaiLocalization/PluginData/ThaiLocalization.cfg`.
+3. Delete the old `GameData/ThaiLocalization` folder, then repeat steps 2, 3 and 5. Do not keep the old folder in `GameData`, even under another name, because the game would load both copies.
+4. Put your saved `ThaiLocalization.cfg` back into `PluginData`.
+
+#### Uninstalling
+
+Close the game, delete `GameData/ThaiLocalization`, and change `buildID64.txt` back to `language = en-us`. This mod adds no parts, so your crafts do not depend on it.
 
 ### In-Game Keyboard Shortcuts
 
